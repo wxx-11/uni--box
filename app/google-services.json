@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "767333741462",
+    "project_id": "unibox-bc06d",
+    "storage_bucket": "unibox-bc06d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:767333741462:android:8521cc6950b80ff5e223b7",
+        "android_client_info": {
+          "package_name": "com.example.unibox"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgoG9cKIRhypDeO12Z-NwSOnFxPwhhQIU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
